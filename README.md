@@ -88,7 +88,7 @@ INF denotes noiseless data. Bold values indicate the best result in each column.
 
 *Algorithm 1 and Figures 6, 8, and 10(A) are reproduced from the [published article](https://doi.org/10.1364/OE.596955), © 2026 Optica Publishing Group under the terms of the Optica Open Access Publishing Agreement.*
 
-## Python implementation and demonstration
+## Python implementation: 2D-SIM reconstruction example
 
 A self-contained **2D-SIM reconstruction example** implemented with [SCICO](https://scico.readthedocs.io/) is provided in [`PnP_SIM_2D.ipynb`](PnP_SIM_2D.ipynb). This demonstration uses synthetic volumetric data with three illumination orientations and three phase shifts per orientation. It is a separate example, not a reproduction of the paper's three-wave experimental results.
 
