@@ -5,7 +5,7 @@
 **Enhanced 2D image reconstruction for 3D structured illumination microscopy using the plug-and-play priors framework**  
 Arash Atibi, Abdulaziz Alqahtani, and Chrysanthe Preza  
 *Optics Express* **34**(15), 28058–28080 (2026).  
-[https://doi.org/10.1364/OE.596955](https://doi.org/10.1364/OE.596955) | [Python example](PnP_SIM_2D.ipynb)
+**Paper:** [https://doi.org/10.1364/OE.596955](https://doi.org/10.1364/OE.596955) | [Python example](PnP_SIM_2D.ipynb)
 ## Overview
 
 PnP-SIM combines a physics-based imaging model with a pretrained DnCNN denoiser within a proximal alternating direction method of multipliers (ADMM) framework. Thick-slice processing accounts for out-of-focus contributions using multiple axial sections of the 3D point spread function (PSF), allowing reconstruction of a selected focal plane without full volumetric processing.
