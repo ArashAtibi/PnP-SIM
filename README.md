@@ -17,31 +17,28 @@ The framework separates the imaging model from the learned prior and can be adap
 
 The thick-slice approximation predicts each raw SIM image at the target focal plane using $Q$ axial object and PSF slices:
 
-$$
-\widehat{g}_{\ell,p}(x,y) :=
+```math
+\widehat{g}_{\ell,p}(x,y)=
 \sum_{q=1}^{Q}\sum_{n=1}^{3}
 [f_q(x,y)j_{\ell,n}(x,y)]
 \otimes_2
 [h_q(x,y)i_{\ell,n}(z=z_q)],
 \quad \ell=1,\ldots,L.
-\tag{3}
-$$
+```
 
 Here, $f_q$ and $h_q$ are object and PSF slices, $j_{\ell,n}$ and $i_{\ell,n}$ are the lateral and axial illumination components, and $\otimes_2$ denotes 2D convolution. For three-wave SIM, $L=15$ measurements are acquired at the target plane. Neighboring slices are estimated internally to account for out-of-focus light; only the focal-plane component is retained.
 
 The reconstruction combines measurement consistency, a learned denoising prior, and non-negativity:
 
-$$
-\underset{\mathbf{f}}{\arg\min}
-\Bigg\{
+```math
+\arg\min_{\mathbf{f}}
+\left(
 \sum_{\ell=1}^{L}\frac{1}{2}
-\|g_{\ell,p}-\widehat{g}_{\ell,p}\|_2^2
+\lVert g_{\ell,p}-\widehat{g}_{\ell,p}\rVert_2^2
 +\mathcal{D}(\mathbf{f})
 +\iota_{\mathrm{NN}}(\mathbf{f})
-\Bigg\}.
-\tag{4}
-$$
-
+\right)
+```
 The functional $\mathcal{D}$ represents the plug-and-play DnCNN prior, while $\iota_{\mathrm{NN}}$ enforces non-negativity. The denoiser operates within the iterative solver rather than as an end-to-end SIM reconstruction network.
 
 <p align="center"><img src="figures/algorithm1.png" width="850" alt="Algorithm 1: PnP-based proximal ADMM"></p>
