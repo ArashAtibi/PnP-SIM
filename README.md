@@ -1,6 +1,6 @@
 # PnP-SIM: Plug-and-Play Reconstruction for Structured Illumination Microscopy
 
-[![Paper](https://img.shields.io/badge/Optics%20Express-Paper-blue)](https://doi.org/10.1364/OE.596955) [![Python](https://img.shields.io/badge/Python-SCICO-blue)](https://scico.readthedocs.io/) [![Notebook](https://img.shields.io/badge/Jupyter-Example-orange)](PnP_SIM_2D.ipynb)
+[![Paper](https://img.shields.io/badge/Optics%20Express-Paper-blue)](https://doi.org/10.1364/OE.596955) [![Notebook](https://img.shields.io/badge/Jupyter-Example-orange)](PnP_SIM_2D.ipynb)
 
 **Enhanced 2D image reconstruction for 3D structured illumination microscopy using the plug-and-play priors framework**  
 Arash Atibi, Abdulaziz Alqahtani, and Chrysanthe Preza  
